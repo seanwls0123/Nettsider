@@ -1,0 +1,36 @@
+# Engangsjobb: henter de ferdige nettsidene fra Cloudflare inn i repoet.
+# Kjøres når denne fila pushes, og sletter seg selv etterpå.
+name: Hent filer fra Cloudflare
+on:
+  push:
+    paths: [".github/workflows/hent-filer.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  hent:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: SWD Norway
+        run: |
+          B=https://swdnorway.seanwilliam2018.workers.dev
+          cd swdnorway
+          curl -fsSL "$B/" -o index.html
+          curl -fsSL "$B/robots.txt" -o robots.txt
+          mkdir -p img
+          for f in swan.webp mattehjelpern.webp mh-logo.png define.webp; do curl -fsSL "$B/img/$f" -o "img/$f"; done
+      - name: Blikkfang (bare de statiske filene)
+        run: |
+          mkdir -p /tmp/bf && cd /tmp/bf
+          wget -q -r -l 5 -p -nH -e robots=off --reject-regex '/(admin|api)(/|$)' https://blikkfang.seanwilliam2018.workers.dev/ || true
+          find . -type f | sort
+          cp -rn ./* "$GITHUB_WORKSPACE/blikkfang/"
+      - name: Commit
+        run: |
+          git rm -q .github/workflows/hent-filer.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Hent nettsidene fra Cloudflare"
+          git push
