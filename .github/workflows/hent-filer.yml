@@ -15,7 +15,7 @@ jobs:
       - name: SWD Norway
         run: |
           B=https://swdnorway.seanwilliam2018.workers.dev
-          cd swdnorway
+          mkdir -p swdnorway && cd swdnorway
           curl -fsSL "$B/" -o index.html
           curl -fsSL "$B/robots.txt" -o robots.txt
           mkdir -p img
