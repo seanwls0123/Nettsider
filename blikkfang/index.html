@@ -1,0 +1,32 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>EyeCatch Studios — Graphic Design Shop</title>
+<meta name=description content="Custom logos, posters, thumbnails and banners for brands and creators who want to get noticed. Made with AI, finished by hand.">
+<meta property=og:title content="EyeCatch Studios — Design that turns heads"><meta property=og:description content="Custom logos, posters, thumbnails and banners. Fast delivery, fair prices."><meta property=og:image content="Kivra.webp"><meta name=theme-color content="#e7e6ff">
+<link rel=preconnect href="https://fonts.googleapis.com"><link rel=preconnect href="https://fonts.gstatic.com" crossorigin><link rel=stylesheet href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap">
+<link rel=stylesheet href="style.css">
+<svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg"><defs><symbol viewBox="0 0 66 42" id="eye"><path d="M1 21Q33 -19 65 21Q33 61 1 21Z" fill="none" stroke="currentColor" stroke-width="5" transform="translate(4 2) scale(.88 .9)"/><circle cx="33" cy="21" r="13"/><circle cx="38" cy="16" r="4" fill="var(--glint,#eeeefe)"/></symbol></defs></svg>
+<header><div class="wrap bar"><a href="#" class="brand"><svg><use href="#eye"/></svg>EyeCatch<span>Studios</span></a>
+<nav><a href="#work">Portfolio</a><a href="#shop">Services</a><a href="#prices">Pricing</a><a href="#faq">FAQ</a></nav>
+<button class="black order">Start a project</button><button id="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button></div></header>
+<main><div class="sequence"><div class="hero"><div class="wrap intro">
+<div class="copy"><div class="over"><i></i> Available for projects</div>
+<h1>Design that<br>turns <em>heads.</em></h1>
+<p>Custom logos, posters, thumbnails and more for brands and creators who want to get noticed.</p>
+<div class="actions"><button class="black order">Start a project</button><a class="outline" href="#work">Explore work</a></div></div>
+<div class="stage"><div id="stack"></div><div class="stamp"><svg><use href="#eye"/></svg></div>
+<div class="controls"><button aria-label="Previous collection" onclick="slide(-1)">‹</button><div id=dots></div><button aria-label="Next collection" onclick="slide(1)">›</button></div></div>
+</div><div class="scene" aria-hidden="true"></div><div class="hint">Scroll to transform</div><button class="result">KIVRA · View project</button></div></div>
+<section id="work" class="wrap"><div class="row"><h2>Selected work<sup>✳</sup></h2><div id="filters"></div></div><div id="gallery"></div><button class="outline" id="more">Show all work</button></section>
+<div class="dark"><section id="shop" class="wrap"><h2>Design shop</h2><p>Pick a service for a custom quote, or choose a fixed package below.</p><div id=services></div></section></div>
+<section id="prices" class="wrap"><h2>Pricing</h2><p>Seriously competitive prices for what you get: fresh concepts, revisions and ready-to-use files in every package, at a fraction of what a typical studio charges. One design per package. Delivery starts when your brief is confirmed.</p><div id="packages"></div></section>
+<section class="wrap" id=faq><h2>Good to know</h2><div id=answers></div></section></main>
+<footer><div class="wrap"><h2>What’s your <em>idea?</em></h2><button class="black order">Start a project</button><div class=row><b>© EyeCatch Studios 2026</b><a href="#">Back to top</a></div></div></footer>
+<dialog id="viewer"><button class="close" aria-label="Close">×</button><img id="full" alt=""><div class=row><button id=prev aria-label="Previous design">‹</button><strong id="caption"></strong><button id=next aria-label="Next design">›</button></div></dialog>
+<dialog id="brief"><button class="close" aria-label="Close">×</button><h2>Start a project</h2><form>
+<label class=hp>Leave this empty<input name=bot-field tabindex=-1 autocomplete=off></label>
+<label>Name<input name=navn required maxlength=200 autocomplete=name></label><label>Email<input name=epost type=email required maxlength=200 autocomplete=email></label>
+<label>Design type<select id=service name=type></select></label><label>Package<select id=plan name=pakke></select></label><label>Your idea<textarea name=beskrivelse required maxlength="2500" placeholder="What’s it for? Include the wording, colors and style you have in mind."></textarea></label>
+<label>Deadline (optional)<input type=date name=frist id=deadline></label><label>Reference images (optional)<input type=file name=referanser id=refs accept="image/*" multiple><small>Up to 5 images, 8 MB total. Only images you have the rights to.</small></label>
+<label class=check><input type=checkbox name=samtykke required> <span>I agree that my details are used to reply to my order. They’re stored with Cloudflare, never shared, and deleted within 12 months.</span></label>
+<b id=estimate></b><button class=black id=send>Send order</button><p id=status role=status></p></form>
+<div id=review hidden><h3>Thanks, your order is in!</h3><p>You’ll get a confirmation and price by email within 24 hours.</p><button class=black id=again>Close</button></div></dialog>
+<script src="app.js"></script><script src="motion.js"></script></html>
