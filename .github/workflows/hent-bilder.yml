@@ -1,0 +1,23 @@
+# Engangsjobb: henter Blikkfang sine porteføljebilder fra Cloudflare. Sletter seg selv etterpå.
+name: Hent Blikkfang-bilder
+on:
+  push:
+    paths: [".github/workflows/hent-bilder.yml"]
+permissions:
+  contents: write
+jobs:
+  hent:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cd blikkfang
+          for n in Nattkino Fiora Phase Mattehjelpern Kivra Moru Sundvik Pomodoro Orvene Mile Brasa Velnor Elvra Casa Tenvaerk Soniq SWD; do
+            curl -fsSL "https://blikkfang.seanwilliam2018.workers.dev/$n.webp" -o "$n.webp" && echo "ok $n" || echo "MANGLER $n"
+          done
+          for f in favicon.ico favicon.svg og.png og.jpg robots.txt; do curl -fsSL "https://blikkfang.seanwilliam2018.workers.dev/$f" -o "$f" 2>/dev/null && echo "ok $f" || rm -f "$f"; done
+      - run: |
+          git rm -q .github/workflows/hent-bilder.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -m "Blikkfang: hent porteføljebilder" && git push
