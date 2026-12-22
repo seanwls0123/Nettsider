@@ -100,9 +100,10 @@ a.card:hover .ar{transform:translateX(4px);color:var(--ink)}
 .pf .k{color:#d6d6d4}.pf h2{color:#fff}
 .pfh{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:32px}
 .projs{display:grid;grid-template-columns:1fr 1fr;gap:0}
-.pj{padding:0 32px}.pj:first-child{padding-left:0;border-right:1px solid rgba(255,255,255,.1)}.pj:last-child{padding-right:0}
+.pj{padding:0 32px}.pj:first-child{padding-left:0;border-right:1px solid rgba(255,255,255,.1)}.pj:nth-child(2){padding-right:0}
+.pj.wide{grid-column:1/-1;padding:44px 0 0;margin-top:44px;border-top:1px solid rgba(255,255,255,.1);display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}.pj.wide .b{margin-top:0}
 .shot{border-radius:16px;overflow:hidden;background:#1b1b1d;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 30px 60px -30px rgba(0,0,0,.9);aspect-ratio:16/10;transform:perspective(1200px) rotateX(4deg) rotateY(-4deg);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
-.pj:last-child .shot{transform:perspective(1200px) rotateX(4deg) rotateY(4deg)}
+.pj:nth-child(2) .shot{transform:perspective(1200px) rotateX(4deg) rotateY(4deg)}
 .pj:hover .shot{transform:perspective(1200px) rotateX(0) rotateY(0) translateY(-4px)}
 .shot img{width:100%;height:100%;object-fit:cover;object-position:top}
 .pj .b{margin-top:26px}
@@ -182,7 +183,7 @@ footer nav a:hover,footer .so a:hover{color:#fff}
  .hero .w{grid-template-columns:1fr}.swan{justify-self:center;width:min(420px,90%);order:-1;margin-bottom:-24px}
  .story{grid-template-columns:1fr;gap:20px}.story .vr{display:none}.story .side{padding-top:0}
  .grid3{grid-template-columns:1fr 1fr}.grid4{grid-template-columns:1fr 1fr}
- .projs{grid-template-columns:1fr;gap:40px}.pj,.pj:first-child,.pj:last-child{padding:0;border:0}
+ .projs{grid-template-columns:1fr;gap:40px}.pj,.pj:first-child,.pj:nth-child(2),.pj.wide{padding:0;border:0}.pj.wide{display:block;margin-top:0}.pj.wide .b{margin-top:26px}
  .steps{grid-template-columns:1fr 1fr;row-gap:36px}.steps:before{display:none}
  .vals{grid-template-columns:1fr 1fr;row-gap:28px}.vals>div{padding:4px 20px}.vals>div:nth-child(odd){padding-left:0;border-left:0}
  .fc{grid-template-columns:1fr}
@@ -196,7 +197,7 @@ footer nav a:hover,footer .so a:hover{color:#fff}
  .vals>div,.vals>div:nth-child(odd){padding:0;border:0}
  .pf{padding:32px 20px;border-radius:22px;margin-inline:-4px}
  .pfh{flex-direction:column;align-items:start}
- .shot,.pj:last-child .shot{transform:none}
+ .shot,.pj:nth-child(2) .shot{transform:none}
  .ct{padding:22px}
  .row{flex-direction:column}.row .btn{justify-content:center}
 }
@@ -259,7 +260,7 @@ footer nav a:hover,footer .so a:hover{color:#fff}
 </div></section>
 
 <section id="portefolje" style="padding-top:24px"><div class="w"><div class="pf rv">
-  <div class="pfh"><div><span class="k" data-i="pf0">Portefølje</span><h2 data-i="p0">Verktøy vi allerede har bygget</h2></div></div>
+  <div class="pfh"><div><span class="k" data-i="pf0">Portefølje</span><h2 data-i="p0">Prosjekter vi allerede har bygget</h2></div></div>
   <div class="projs">
     <article class="pj">
       <div class="shot"><img src="/img/mattehjelpern.webp" width="1000" height="563" loading="lazy" alt="MatteHjelpern: rutepapir med tall, figurer og tastatur på skjermen"></div>
@@ -275,6 +276,14 @@ footer nav a:hover,footer .so a:hover{color:#fff}
         <p data-i="p2">Et komplett ytelsesprogram for Windows-spillere. Trimmer systemet for spilling med live-statistikk, nettverksoptimalisering og fartstest, og samler crosshair-overlay, aim-trener og spillprofiler på ett sted. Har også MixMaster med volummikser og equalizer, og Define Your Clips for å ta opp og lagre klipp. Alle endringer kan angres med ett klikk.</p>
         <p class="meta" data-i="p2m">3 dagers gratis prøveperiode · Lite- og Full-versjon</p>
         <a class="btn g" href="https://defineopti.vercel.app/" target="_blank" rel="noopener"><span data-i="p2l">Se prosjektet</span><svg class="i" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    </article>
+    <article class="pj wide">
+      <div class="shot"><img src="/img/eyecatch.webp" width="1440" height="900" loading="lazy" alt="EyeCatch Studios: forsiden med teksten «Design that turns heads» og tre plakater"></div>
+      <div class="b"><span class="tag" data-i="p3g">Grafisk design · Nettside</span>
+        <h3><svg class="plogo" viewBox="0 0 66 66" aria-hidden="true"><rect width="66" height="66" fill="#e7e6ff"/><g transform="translate(9 17.700) scale(.727)" color="#111114" fill="#111114"><path d="M1 21Q33 -19 65 21Q33 61 1 21Z" fill="none" stroke="currentColor" stroke-width="5" transform="translate(4 2) scale(.88 .9)"/><circle cx="33" cy="21" r="13"/><circle cx="38" cy="16" r="4" fill="#e7e6ff"/></g></svg>EyeCatch Studios</h3>
+        <p data-i="p3">Et designstudio på nett for plakater, logoer, bannere og YouTube-thumbnails. Nettsiden har en animert forside, portefølje, faste pakker og et bestillingsskjema der du kan legge ved egne bilder.</p>
+        <p class="meta" data-i="p3m">Laget med AI og finpusset for hånd · Nettsiden er på engelsk</p>
+        <a class="btn g" href="https://blikkfang.vercel.app/" target="_blank" rel="noopener"><span data-i="p3l">Se prosjektet</span><svg class="i" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
     </article>
   </div>
 </div></div></section>
@@ -375,9 +384,11 @@ v3t:"Automating repetitive tasks",v3:"Stop copying, pasting and sending the same
 v4t:"Simple mobile-friendly solutions",v4:"Tools that work as well on a phone as on a PC, with big buttons and a clear layout.",
 v5t:"Integrations between systems",v5:"Get the programs you already use to talk to each other, so data flows where it should.",
 v6t:"Technical advice and idea development",v6:"Got an idea but don’t know where to start? We help you work out what’s worth building.",
-pf0:"Portfolio",p0:"Tools we have already built",p1g:"School and learning · Windows",
+pf0:"Portfolio",p0:"Projects we have already built",p1g:"School and learning · Windows",
 p1:"A maths tool for students who understand the subject but struggle to write and draw by hand. Big buttons, ready-made symbols, a grid and a handbook that reads aloud. Made for my little brother, now available to others.",
-p2g:"Gaming & performance · Windows",p2:"A complete performance app for Windows gamers. Tunes your system for gaming with live stats, network optimization and a speed test, and brings crosshair overlay, aim trainer and game presets together in one place. Includes MixMaster with a volume mixer and equalizer, and Define Your Clips for recording and saving clips. Every change can be undone in one click.",p2m:"3-day free trial · Lite and Full editions",p2l:"See the project",pl:"See the project",
+p2g:"Gaming & performance · Windows",p2:"A complete performance app for Windows gamers. Tunes your system for gaming with live stats, network optimization and a speed test, and brings crosshair overlay, aim trainer and game presets together in one place. Includes MixMaster with a volume mixer and equalizer, and Define Your Clips for recording and saving clips. Every change can be undone in one click.",p2m:"3-day free trial · Lite and Full editions",p2l:"See the project",
+p3g:"Graphic design · Website",p3:"An online design studio for posters, logos, banners and YouTube thumbnails. The site has an animated front page, a portfolio, fixed packages and an order form where you can attach your own images.",p3m:"Made with AI and refined by hand · Website in English",p3l:"See the project",
+pl:"See the project",
 f0:"Who is it for?",f1:"Anyone with a digital need.",
 f2t:"Individuals",f2:"A tool of your own for a hobby, the family or an everyday challenge that no ready-made app quite solves.",
 f3t:"Founders",f3:"Get your idea out into the world quickly, with a simple first version you can test before investing more.",
