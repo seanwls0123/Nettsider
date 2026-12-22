@@ -12,7 +12,6 @@ arkA:"Grid paper. Write with your keyboard or the buttons below.",
 b1:"Try before you ask.",b2:"These are small samples of what we make. They work, so go ahead and press things.",
 v1t:"Websites and apps",v1:"Websites, booking and small apps that run right in the browser, as good on a phone as on a PC.",v2t:"Internal tools",v2:"Gather numbers, lists and routines in one place, so your team can leave the spreadsheet nobody fully trusts.",v3t:"Automation",v3:"Stop copying, pasting and sending the same thing again and again. Let the machine handle the boring part.",v4t:"Integrations",v4:"Get the programs you already use to talk to each other, so data flows where it should.",
 v5:"Got an idea but don’t know where to start? We can also help you work out what’s worth building.",v5l:"Ask for advice",
-k0:"What does that boring task cost you?",ka:"Each time it takes",kb:"And you do it",kc:"hours a year",kd:"Add it to my request",ke:"Based on 46 working weeks and 7.5-hour days.",
 p0:"Built and in use.",p1:"A maths tool for students who understand the subject but struggle to write and draw by hand. Big buttons, ready-made symbols, a grid and a handbook that reads aloud. Made for my little brother, now available to others.",p1m:"Windows app",pl1:"Visit MatteHjelpern",p1a:"MatteHjelpern: grid paper with numbers, shapes and an on-screen keyboard",
 p2:"A performance app for Windows gamers. Tunes the system, tests the network and brings crosshair, aim trainer, game presets, volume mixer and clips together in one place. Every change can be undone in one click.",p2m:"Windows app, 3-day free trial",pl2:"Visit Define",p2a:"Define Optimization: dashboard with system status and quick actions",
 p3:"An online design studio for posters, logos, banners and YouTube thumbnails. Animated front page, portfolio, fixed packages and an order form where you can attach your own images.",p3m:"Website in English. Designs are made with AI and refined by hand",pl3:"Visit EyeCatch",p3a:"EyeCatch Studios: front page with the text “Design that turns heads” and three posters",
@@ -174,26 +173,6 @@ function sc(){nav.classList.toggle("sc",scrollY>40);}addEventListener("scroll",s
   }
   onLang.push(d1,d2,d3,d4);
 })();
-
-/* ===== tidskalkulator ===== */
-var hrs=0;
-function calc(){
-  var m=+$("rm").value,u=+$("ru").value;hrs=Math.round(m*u*46/60);
-  [["rm",5,120],["ru",1,25]].forEach(function(x){$(x[0]).style.setProperty("--p",(+$(x[0]).value-x[1])/(x[2]-x[1])*100+"%");});
-  $("om").textContent=m+L(" minutter"," minutes");
-  $("ou").textContent=u===1?L("1 gang i uka","once a week"):u+L(" ganger i uka"," times a week");
-  $("on").textContent=hrs.toLocaleString(loc());
-  var d=Math.round(m*u*46/60/7.5);
-  $("od").textContent=d<1?L("Det er under en arbeidsdag.","That’s less than one working day."):L("Det er omtrent "+d+(d===1?" hel arbeidsdag.":" hele arbeidsdager."),"That’s about "+d+(d===1?" full working day.":" full working days."));
-}
-$("rm").oninput=$("ru").oninput=calc;onLang.push(calc);
-$("ob").onclick=function(){
-  sel("need",2);
-  var m=$("ms"),line=L("Vi har en oppgave som tar "+$("om").textContent+", "+$("ou").textContent+". Det blir rundt "+hrs+" timer i året. Oppgaven er: ","We have a task that takes "+$("om").textContent+", "+$("ou").textContent+". That’s around "+hrs+" hours a year. The task is: ");
-  if(!m.value.trim()||m.dataset.auto) {m.value=line;m.dataset.auto=1;}
-  $("kontakt").scrollIntoView();setTimeout(function(){m.focus({preventScroll:true});m.setSelectionRange(m.value.length,m.value.length);},600);
-};
-$("ms").addEventListener("input",function(){delete this.dataset.auto;});
 
 /* ===== kontakt: setningen ===== */
 var pick={who:0,need:0,time:0,bud:0},nm="",OPT={
