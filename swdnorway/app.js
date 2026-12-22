@@ -1,6 +1,6 @@
 "use strict";
 /* ===== INNSTILLINGER ===== */
-var EMAIL="seanmattehjelpern@gmail.com";
+var EMAIL="kontakt@swdnorway.no";
 var WEB3FORMS_KEY="f108686b-cf83-47e0-badf-d4864bfc7b95";
 
 /* Norsk ligger i index.html. Engelsk ligger her. */
