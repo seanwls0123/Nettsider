@@ -3,155 +3,500 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>SWD Norway – vi bygger verktøyet du mangler</title>
-<meta name="description" content="Vi bygger skreddersydde nettsider, apper og automatiseringer for privatpersoner, små bedrifter og organisasjoner. Du vet prisen før vi starter.">
-<link rel="canonical" href="https://swdnorway.no/">
+<title>SWD Norway – digitale verktøy som gjør hverdagen enklere</title>
+<meta name="description" content="Vi bygger skreddersydde nettsider, apper, automatiseringer og verktøy for privatpersoner, små bedrifter og organisasjoner.">
+<meta property="og:title" content="SWD Norway">
+<meta property="og:description" content="Skreddersydde digitale verktøy som faktisk blir brukt.">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="SWD Norway">
-<meta property="og:locale" content="nb_NO">
-<meta property="og:url" content="https://swdnorway.no/">
-<meta property="og:title" content="Vi bygger verktøyet du mangler">
-<meta property="og:description" content="Skreddersydde nettsider, apper og automatiseringer. Prøv noen av dem rett på siden.">
-<meta property="og:image" content="https://swdnorway.no/img/deling.jpg">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="En svane i krom på en stille fjord">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#d3e0e6">
-<link rel="icon" type="image/svg+xml" href="/ikon.svg">
-<link rel="preload" href="/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css">
-<script src="/boot.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"SWD Norway","alternateName":"Swann Developments","url":"https://swdnorway.no/","email":"kontakt@swdnorway.no","image":"https://swdnorway.no/img/deling.jpg","description":"Skreddersydde nettsider, apper, interne verktøy og automatiseringer.","areaServed":"NO","knowsLanguage":["no","en"],"sameAs":["https://instagram.com/seannwls"]}</script>
-<script src="/app.js" defer></script>
-<script src="/fjord.js" defer></script>
+<meta name="theme-color" content="#f6f6f5">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20160%20160'%3E%3Cdefs%3E%3CclipPath%20id='c'%3E%3Crect%20y='15'%20width='400'%20height='90'/%3E%3C/clipPath%3E%3C/defs%3E%3Crect%20width='160'%20height='160'%20rx='36'%20fill='%230d0d0d'/%3E%3Cg%20transform='translate(9.4%2058.4)%20scale(.36)'%20clip-path='url(%23c)'%20fill='none'%20stroke='%23f2f2f1'%20stroke-width='22'%20stroke-linejoin='round'%3E%3Cpath%20d='M110%2026H38Q24%2026%2024%2040V46Q24%2060%2038%2060H92Q106%2060%20106%2074V80Q106%2094%2092%2094H20'/%3E%3Cpath%20d='M143.9%2010L176%2094L206%2044L236%2094L268.1%2010'/%3E%3Cpath%20d='M300%2026V94H340Q368%2094%20368%2060Q368%2026%20340%2026Z'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f6f5;--card:#fff;--ink:#0f0f10;--mut:#66676b;--soft:#8d8e92;--line:#e6e6e4;--dark:#0d0d0e;--r:16px;--sh:0 1px 2px rgba(16,16,18,.04),0 8px 24px -12px rgba(16,16,18,.10)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit}
+.w{width:min(1160px,100% - 48px);margin-inline:auto}
+.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 14px;border-radius:8px;z-index:99}.skip:focus{left:8px}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:6px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(246,246,245,.78);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
+.nav.sc{border-color:var(--line)}
+.nav .w{display:flex;align-items:center;gap:24px;height:68px}
+.brand{font-size:19px;letter-spacing:-.02em;display:flex;align-items:center;gap:14px;white-space:nowrap}
+.brand b{font-weight:700}.brand span{font-weight:400;color:#2a2a2c}
+.brand:after{content:"";width:1px;height:20px;background:#cfcfcd}
+.links{display:flex;gap:2px;list-style:none;margin-inline:auto}
+.links a{display:block;font-size:13.5px;font-weight:500;color:#3a3b3e;padding:7px 14px;border-radius:999px;transition:background .2s,color .2s}
+.links a:hover{background:rgba(0,0,0,.05)}
+.links a.on{background:#fff;color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.06),0 0 0 1px rgba(0,0,0,.04)}
+.lang{display:flex;background:#fff;border-radius:999px;padding:3px;box-shadow:0 0 0 1px var(--line)}
+.lang button{border:0;background:none;font-size:12px;font-weight:600;padding:5px 11px;border-radius:999px;cursor:pointer;color:#55565a}
+.lang button[aria-pressed=true]{background:var(--ink);color:#fff}
+.menu{display:none;border:0;background:#fff;width:40px;height:40px;border-radius:12px;box-shadow:0 0 0 1px var(--line);cursor:pointer;align-items:center;justify-content:center}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;font-size:14.5px;font-weight:600;padding:13px 22px;border-radius:12px;background:var(--ink);color:#fff;border:1px solid var(--ink);cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 24px -10px rgba(0,0,0,.45)}
+.btn .i{width:17px;height:17px;transition:transform .2s}.btn:hover .i{transform:translateX(3px)}
+.btn.o{background:#fff;color:var(--ink);border-color:#cfcfcd}
+.btn.o:hover{box-shadow:0 8px 20px -12px rgba(0,0,0,.25)}
+.btn.g{background:transparent;color:#fff;border-color:rgba(255,255,255,.35);padding:10px 18px;font-size:13.5px}
+.btn.g:hover{background:rgba(255,255,255,.08)}
+
+/* type */
+.k{display:flex;align-items:center;gap:14px;font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#3b3c40;margin-bottom:12px}
+.k:after{content:"";width:44px;height:1px;background:currentColor;opacity:.35}
+h2{font-size:clamp(28px,3.2vw,38px);font-weight:500;letter-spacing:-.025em;line-height:1.15}
+h3{font-size:16px;font-weight:600;letter-spacing:-.01em;line-height:1.35}
+.mut{color:var(--mut)}
+section{padding:64px 0}
+.head{margin-bottom:32px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:64px 0 72px;background:radial-gradient(1200px 520px at 78% 18%,#fff 0%,rgba(255,255,255,0) 60%),linear-gradient(180deg,#fbfbfa,var(--bg))}
+.waves{position:absolute;inset:0;pointer-events:none}
+.hero .w{position:relative;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:24px}
+.hero h1{font-size:clamp(38px,5.2vw,62px);font-weight:300;letter-spacing:-.035em;line-height:1.04;margin:10px 0 22px}
+.hero h1 strong{font-weight:700;display:block}
+.lead{font-size:clamp(16px,1.4vw,18px);color:#55565a;max-width:520px;font-weight:400}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.chips{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;margin-top:28px;font-size:13px;color:var(--soft)}
+.chips li{display:flex;align-items:center;gap:8px}.chips li:before{content:"";width:5px;height:5px;border-radius:50%;background:#b9b9b7}
+.swan{position:relative;justify-self:end;width:min(560px,100%);aspect-ratio:520/412}
+.swan img{width:100%;height:100%;object-fit:cover;-webkit-mask-image:radial-gradient(ellipse 50% 50% at 52% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 52% 50%,#000 62%,transparent 100%);mix-blend-mode:multiply;animation:float 7s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+
+/* story */
+.story{display:grid;grid-template-columns:1.15fr auto .85fr;gap:48px;align-items:start}
+.story .vr{width:1px;align-self:stretch;background:var(--line)}
+.story h2{margin-bottom:18px}
+.story p+p{margin-top:14px}
+.story .side{padding-top:34px}
+.quote{font-size:20px;line-height:1.45;letter-spacing:-.015em;font-weight:500;color:var(--ink)}
+.quote:before{content:"“";display:block;font-size:56px;line-height:.6;color:#c9c9c7;margin-bottom:10px;font-weight:300}
+.sig{margin-top:18px;font-size:13px;color:var(--soft);display:flex;align-items:center;gap:10px}.sig:before{content:"";width:22px;height:1px;background:currentColor}
+
+/* cards */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{position:relative;display:flex;gap:16px;align-items:flex-start;background:var(--card);border-radius:var(--r);padding:22px 22px 22px 20px;box-shadow:var(--sh),0 0 0 1px rgba(0,0,0,.035);transition:transform .25s,box-shadow .25s}
+a.card:hover{transform:translateY(-3px);box-shadow:0 2px 4px rgba(0,0,0,.04),0 18px 36px -18px rgba(0,0,0,.22),0 0 0 1px rgba(0,0,0,.05)}
+.ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;flex:none;background:#f3f3f2;color:var(--ink)}
+.card .t{flex:1;min-width:0}
+.card p{font-size:13.5px;color:var(--mut);margin-top:4px;line-height:1.55}
+.card .ar{width:18px;height:18px;margin-top:3px;color:#9a9b9e;transition:transform .25s,color .25s}
+a.card:hover .ar{transform:translateX(4px);color:var(--ink)}
+
+/* portfolio */
+.pf{background:var(--dark);color:#fff;border-radius:28px;padding:44px 40px 40px;position:relative;overflow:hidden}
+.pf:before{content:"";position:absolute;inset:-40% -10% auto auto;width:640px;height:640px;background:radial-gradient(closest-side,rgba(255,255,255,.07),transparent);pointer-events:none}
+.pf .k{color:#d6d6d4}.pf h2{color:#fff}
+.pfh{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:32px}
+.projs{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.pj{padding:0 32px}.pj:first-child{padding-left:0;border-right:1px solid rgba(255,255,255,.1)}.pj:nth-child(2){padding-right:0}
+.pj.wide{grid-column:1/-1;padding:44px 0 0;margin-top:44px;border-top:1px solid rgba(255,255,255,.1);display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}.pj.wide .b{margin-top:0}
+.shot{border-radius:16px;overflow:hidden;background:#1b1b1d;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 30px 60px -30px rgba(0,0,0,.9);aspect-ratio:16/10;transform:perspective(1200px) rotateX(4deg) rotateY(-4deg);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.pj:nth-child(2) .shot{transform:perspective(1200px) rotateX(4deg) rotateY(4deg)}
+.pj:hover .shot{transform:perspective(1200px) rotateX(0) rotateY(0) translateY(-4px)}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top}
+.pj .b{margin-top:26px}
+.tag{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#a3a3a6;font-weight:600}
+.pj h3{font-size:22px;font-weight:600;margin:8px 0 10px;display:flex;align-items:center;gap:12px;color:#fff}
+.plogo{width:36px;height:36px;border-radius:10px}
+.pj p{color:#b7b7ba;font-size:14.5px}
+.pj .meta{font-size:13px;color:#8e8e92;margin-top:10px}
+.pj .btn{margin-top:20px}
+
+/* steps */
+.steps{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;position:relative;margin-top:8px}
+.steps:before{content:"";position:absolute;left:16px;right:16px;top:16px;height:1px;background:linear-gradient(90deg,#cfcfcd,#e3e3e1)}
+.steps li{position:relative}
+.n{width:33px;height:33px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:600;background:#fff;box-shadow:0 0 0 1px #d6d6d4;position:relative;margin-bottom:18px}
+.steps li:first-child .n{background:var(--ink);color:#fff;box-shadow:none}
+.steps p{font-size:14px;color:var(--mut);margin-top:6px}
+
+/* values */
+.vals{display:grid;grid-template-columns:repeat(4,1fr)}
+.vals>div{display:flex;gap:16px;padding:4px 26px}
+.vals>div:first-child{padding-left:0}
+.vals>div+div{border-left:1px solid var(--line)}
+.vals p{font-size:13.5px;color:var(--mut);margin-top:4px}
+
+/* faq + contact */
+.fc{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.faq{display:grid;gap:10px}
+.faq details{background:#fff;border-radius:14px;box-shadow:var(--sh),0 0 0 1px rgba(0,0,0,.035);transition:box-shadow .2s}
+.faq summary{list-style:none;cursor:pointer;padding:17px 20px;font-size:14.5px;font-weight:500;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";font-size:20px;font-weight:300;line-height:1;transition:transform .25s;color:#55565a}
+.faq details[open] summary:after{transform:rotate(45deg)}
+.faq details p{padding:0 20px 18px;font-size:14px;color:var(--mut)}
+.ct{background:#fff;border-radius:22px;padding:30px;box-shadow:var(--sh),0 0 0 1px rgba(0,0,0,.04)}
+.ct h2{font-size:clamp(24px,2.6vw,30px)}
+.ct .intro{font-size:14px;color:var(--mut);margin:10px 0 14px}
+.direct{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.direct a{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:500;padding:7px 12px;border-radius:999px;background:#f4f4f3;transition:background .2s}
+.direct a:hover{background:#ebebea}.direct .i{width:16px;height:16px}
+form{display:grid;gap:14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:6px;font-size:12.5px;font-weight:600;color:#2b2c2f}
+label small{font-weight:400;color:var(--soft)}
+input,select,textarea{width:100%;border:1px solid #dcdcda;border-radius:10px;padding:11px 13px;font-size:14px;background:#fff;transition:border-color .2s,box-shadow .2s;font-weight:400}
+textarea{min-height:110px;resize:vertical}
+select{appearance:none;-webkit-appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23333' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 13px center;padding-right:34px}
+input::placeholder,textarea::placeholder{color:#a5a6a9}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--ink);box-shadow:0 0 0 3px rgba(15,15,16,.08)}
+[aria-invalid=true]{border-color:#c2410c}
+.er{font-size:12px;color:#b4380a;font-weight:500;min-height:0}
+form .btn{justify-content:center;width:100%;margin-top:4px;padding:14px}
+.ok{text-align:center;padding:40px 10px}
+.ok .ic{margin:0 auto 14px;background:var(--ink);color:#fff}
+
+/* footer */
+footer{background:var(--dark);color:#d9d9d7;margin-top:40px}
+footer .w{display:flex;align-items:center;gap:28px;flex-wrap:wrap;padding:26px 0}
+footer .brand{color:#fff}footer .brand span{color:#e6e6e4}footer .brand:after{display:none}
+footer .tl{font-size:13px;color:#9b9b9e}
+footer nav{display:flex;gap:24px;margin-left:auto;font-size:13px}
+footer nav a:hover,footer .so a:hover{color:#fff}
+.so{display:flex;gap:16px}.so .i{width:19px;height:19px}
+.cp{width:100%;border-top:1px solid rgba(255,255,255,.08);padding-top:16px;font-size:12px;color:#7c7c80}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.swan img{animation:none}html{scroll-behavior:auto}}
+
+/* responsive */
+@media (max-width:1080px){.links a{padding:7px 10px;font-size:13px}}
+@media (max-width:980px){
+ .links{display:none;position:absolute;top:68px;left:12px;right:12px;flex-direction:column;background:#fff;border-radius:18px;padding:10px;box-shadow:0 20px 40px -16px rgba(0,0,0,.25),0 0 0 1px var(--line)}
+ .links.open{display:flex}.links a{padding:12px 14px;font-size:15px}
+ .menu{display:flex;margin-left:auto}.lang{order:2}
+ .hero .w{grid-template-columns:1fr}.swan{justify-self:center;width:min(420px,90%);order:-1;margin-bottom:-24px}
+ .story{grid-template-columns:1fr;gap:20px}.story .vr{display:none}.story .side{padding-top:0}
+ .grid3{grid-template-columns:1fr 1fr}.grid4{grid-template-columns:1fr 1fr}
+ .projs{grid-template-columns:1fr;gap:40px}.pj,.pj:first-child,.pj:nth-child(2),.pj.wide{padding:0;border:0}.pj.wide{display:block;margin-top:0}.pj.wide .b{margin-top:26px}
+ .steps{grid-template-columns:1fr 1fr;row-gap:36px}.steps:before{display:none}
+ .vals{grid-template-columns:1fr 1fr;row-gap:28px}.vals>div{padding:4px 20px}.vals>div:nth-child(odd){padding-left:0;border-left:0}
+ .fc{grid-template-columns:1fr}
+ footer nav{margin-left:0}
+}
+@media (max-width:620px){
+ .w{width:calc(100% - 32px)}
+ .brand:after{display:none}
+ section{padding:48px 0}.hero{padding:28px 0 48px}
+ .grid3,.grid4,.steps,.vals,.two{grid-template-columns:1fr}
+ .vals>div,.vals>div:nth-child(odd){padding:0;border:0}
+ .pf{padding:32px 20px;border-radius:22px;margin-inline:-4px}
+ .pfh{flex-direction:column;align-items:start}
+ .shot,.pj:nth-child(2) .shot{transform:none}
+ .ct{padding:22px}
+ .row{flex-direction:column}.row .btn{justify-content:center}
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#main" data-i="skip">Hopp til innhold</a>
 
 <header class="nav"><div class="w">
-  <a class="brand" href="#top" aria-label="SWD Norway"><svg viewBox="14 9 362 92" aria-hidden="true"><path d="M110 26H38Q24 26 24 40V46Q24 60 38 60H92Q106 60 106 74V80Q106 94 92 94H20M143.9 10L176 94L206 44L236 94L268.1 10M300 26V94H340Q368 94 368 60Q368 26 340 26Z"/></svg><span>Norway</span></a>
-  <nav id="links" aria-label="Meny">
-    <a href="#historie" data-i="n1">Historien</a>
-    <a href="#bygger" data-i="n2">Hva vi bygger</a>
-    <a href="#prosjekter" data-i="np">Prosjekter</a>
-    <a href="#prosess" data-i="n3">Slik jobber vi</a>
-    <a href="#faq" data-i="n4">Spørsmål</a>
-    <a class="mob" href="#kontakt" data-i="nc">Kontakt oss</a>
-  </nav>
-  <div class="tools">
-    <button class="ib" id="tema" type="button" aria-pressed="false" aria-label="Nattmodus"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="mo" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.500 10.500Z"/><g class="so"><circle cx="12" cy="12" r="4"/><path d="M12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M5.300 18.700l1.400-1.400M17.300 6.700l1.400-1.400"/></g></svg></button>
-    <button class="ib txt" id="lang" type="button" lang="en" aria-label="Switch to English">EN</button>
-    <a class="btn sm" href="#kontakt" data-i="nc">Kontakt oss</a>
-    <button class="ib menu" type="button" aria-label="Meny" aria-expanded="false" aria-controls="links"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button>
-  </div>
+  <a class="brand" href="#top" aria-label="SWD Norway"><b>SWD</b><span>Norway</span></a>
+  <ul class="links" id="links">
+    <li><a href="#top" data-i="nh">Hjem</a></li>
+    <li><a href="#historie" data-i="n1">Historien</a></li>
+    <li><a href="#bygger" data-i="n2">Hva vi bygger</a></li>
+    <li><a href="#portefolje" data-i="np">Portefølje</a></li>
+    <li><a href="#prosess" data-i="n3">Slik jobber vi</a></li>
+    <li><a href="#faq" data-i="n4">Spørsmål</a></li>
+    <li><a href="#kontakt" data-i="nc">Kontakt oss</a></li>
+  </ul>
+  <div class="lang" role="group" aria-label="Språk / Language"><button type="button" data-l="no" aria-pressed="true">NO</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
+  <button class="menu" type="button" aria-label="Meny" aria-expanded="false" aria-controls="links"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div></header>
 
 <main id="main">
 <section class="hero" id="top">
-  <canvas id="fjord" aria-hidden="true"></canvas>
-  <img id="svane" src="/img/svane.webp" width="1100" height="831" alt="" fetchpriority="high">
-  <div class="w"><div class="hero-in">
-    <h1 data-i="h1">Vi bygger verktøyet du mangler.</h1>
-    <p data-i="lead">Nettsider, apper og automatiseringer for privatpersoner, små bedrifter og organisasjoner. Fortell oss hva som tar for mye tid, så finner vi en enkel løsning.</p>
-    <div class="row"><a class="btn" href="#kontakt" data-i="c1">Send en forespørsel</a><a class="btn o" href="#bygger" data-i="c2">Prøv det vi bygger</a></div>
-  </div></div>
+  <svg class="waves" viewBox="0 0 1440 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="wg" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".55" stop-color="#fff"/><stop offset="1" stop-color="#e9e9e8"/></linearGradient><linearGradient id="wg2" x1="0" x2="1"><stop offset="0" stop-color="#e4e4e2" stop-opacity="0"/><stop offset="1" stop-color="#dededc"/></linearGradient></defs><path d="M520 640C760 520 900 300 1440 230V640Z" fill="url(#wg)" opacity=".9"/><path d="M700 640C920 560 1100 380 1440 340" fill="none" stroke="url(#wg2)" stroke-width="2"/><path d="M820 640C1000 580 1180 460 1440 430" fill="none" stroke="url(#wg2)" stroke-width="1.5" opacity=".7"/></svg>
+  <div class="w">
+    <div>
+      <span class="k rv">SWD Norway</span>
+      <h1 class="rv"><span data-i="h1a">Digitale verktøy som faktisk gjør</span> <strong data-i="h1b">hverdagen enklere.</strong></h1>
+      <p class="lead rv" data-i="lead">Vi bygger skreddersydde nettsider, apper og automatiseringer for privatpersoner, små bedrifter og organisasjoner. Fortell oss hva som tar for mye tid, så finner vi en enkel løsning.</p>
+      <div class="row rv"><a class="btn" href="#kontakt"><span data-i="c1">Send en forespørsel</span><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn o" href="#bygger" data-i="c2">Se hva vi kan bygge</a></div>
+      <ul class="chips rv"><li data-i="t1">Ingen teknisk kunnskap nødvendig</li><li data-i="t2">Personlig oppfølging</li><li data-i="t3">Fra liten idé til ferdig løsning</li></ul>
+    </div>
+    <div class="swan"><img src="/img/swan.webp" width="520" height="412" alt="" fetchpriority="high"></div>
+  </div>
 </section>
 
-<section id="historie"><div class="w duo">
-  <div class="prose">
+<section id="historie"><div class="w story">
+  <div class="rv">
+    <span class="k" data-i="s0">Historien vår</span>
     <h2 data-i="s1">Det startet med å hjelpe lillebroren min.</h2>
-    <p data-i="s2">Han forsto matematikken fint, men å få svaret ned på papiret var det som stoppet ham. Så jeg laget et lite verktøy: rutenett, store knapper og ferdige symboler, slik at han kunne konsentrere seg om å tenke.</p>
-    <p data-i="s3">Det fungerte bedre enn jeg hadde turt å håpe. Og det fikk meg til å tenke på alle andre som har et lite, praktisk problem som en enkel digital løsning kan fjerne.</p>
-    <p class="big" data-i="s4">Gode verktøy trenger ikke være store. De må bare passe til den som skal bruke dem.</p>
+    <p class="mut" data-i="s2">Han forsto matematikken fint, men å få svaret ned på papiret var det som stoppet ham. Så jeg laget et lite verktøy: rutenett, store knapper og ferdige symboler, slik at han kunne konsentrere seg om å tenke.</p>
+    <p class="mut" data-i="s3">Det fungerte bedre enn jeg hadde turt å håpe. Og det fikk meg til å tenke på alle andre som har et lite, praktisk problem som en enkel digital løsning kan fjerne.</p>
   </div>
-  <div class="ark" id="ark">
-    <div class="paper" id="paper" tabindex="0" role="application" data-a="arkA" aria-label="Rutepapir. Skriv med tastaturet eller knappene under."></div>
-    <p class="hint" id="arkmsg" aria-live="polite"></p>
-    <div class="keys" id="keys"></div>
-  </div>
+  <div class="vr"></div>
+  <div class="side rv"><p class="quote" data-i="s4">Gode verktøy trenger ikke være store. De må bare passe til den som skal bruke dem.</p><p class="sig">SWD Norway</p></div>
 </div></section>
 
 <section id="bygger"><div class="w">
-  <div class="head"><h2 data-i="b1">Prøv før du spør.</h2><p data-i="b2">Dette er små smakebiter på det vi lager. De virker, så trykk i vei.</p></div>
-  <div class="bench" id="bench">
-    <button class="tab" type="button" id="t1" aria-controls="d1" aria-expanded="true"><b data-i="v1t">Nettsider og apper</b><span data-i="v1">Nettsider, bestilling og små apper som kjører rett i nettleseren, like godt på mobil som på PC.</span></button>
-    <div class="demo" id="d1" role="region" aria-labelledby="t1"></div>
-    <button class="tab" type="button" id="t2" aria-controls="d2" aria-expanded="false"><b data-i="v2t">Interne verktøy</b><span data-i="v2">Samle tall, lister og rutiner på ett sted, så teamet slipper regneark som ingen helt stoler på.</span></button>
-    <div class="demo" id="d2" role="region" aria-labelledby="t2" hidden></div>
-    <button class="tab" type="button" id="t3" aria-controls="d3" aria-expanded="false"><b data-i="v3t">Automatisering</b><span data-i="v3">Slipp å kopiere, lime inn og sende det samme igjen og igjen. La maskinen ta det kjedelige.</span></button>
-    <div class="demo" id="d3" role="region" aria-labelledby="t3" hidden></div>
-    <button class="tab" type="button" id="t4" aria-controls="d4" aria-expanded="false"><b data-i="v4t">Integrasjoner</b><span data-i="v4">Få programmene du allerede bruker til å snakke sammen, så data flyter dit den skal.</span></button>
-    <div class="demo" id="d4" role="region" aria-labelledby="t4" hidden></div>
+  <div class="head rv"><span class="k" data-i="b0">Hva vi bygger</span><h2 data-i="b1">Fra små hjelpere til hele løsninger.</h2></div>
+  <div class="grid3">
+    <a class="card rv" href="#kontakt"><span class="ic"><svg class="i" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span><span class="t"><h3 data-i="v1t">Skreddersydde nettsider og webapper</h3><p data-i="v1">Nettsider, bestillingsløsninger og små apper som kjører rett i nettleseren, uten noe som må installeres.</p></span><svg class="i ar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="card rv" href="#kontakt"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M8 16v-4M13 16V8M18 16v-6"/></svg></span><span class="t"><h3 data-i="v2t">Interne verktøy og dashboards</h3><p data-i="v2">Samle tall, lister og rutiner på ett sted, så teamet ditt slipper regneark som ingen helt stoler på.</p></span><svg class="i ar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="card rv" href="#kontakt"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></span><span class="t"><h3 data-i="v3t">Automatisering av repetitive oppgaver</h3><p data-i="v3">Slipp å kopiere, lime inn og sende det samme igjen og igjen. La maskinen ta det kjedelige.</p></span><svg class="i ar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="card rv" href="#kontakt"><span class="ic"><svg class="i" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></span><span class="t"><h3 data-i="v4t">Enkle mobilvennlige løsninger</h3><p data-i="v4">Verktøy som fungerer like godt på telefonen som på PC-en, med store knapper og tydelig oppsett.</p></span><svg class="i ar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="card rv" href="#kontakt"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></span><span class="t"><h3 data-i="v5t">Integrasjoner mellom systemer</h3><p data-i="v5">Få programmene du allerede bruker til å snakke sammen, slik at data flyter dit den skal.</p></span><svg class="i ar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="card rv" href="#kontakt"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7l10-5z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg></span><span class="t"><h3 data-i="v6t">Teknisk rådgivning og idéutvikling</h3><p data-i="v6">Har du en idé, men vet ikke hvor du skal begynne? Vi hjelper deg å finne ut hva som er verdt å bygge.</p></span><svg class="i ar" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   </div>
-  <p class="after"><span data-i="v5">Har du en idé, men vet ikke hvor du skal begynne? Vi hjelper deg også å finne ut hva som er verdt å bygge.</span> <a href="#kontakt" data-need="4" data-i="v5l">Spør om råd</a></p>
 </div></section>
 
-<section id="prosjekter">
-  <div class="w head"><h2 data-i="p0">Bygget og i bruk.</h2></div>
-  <div class="stackp">
-    <article class="pj mh"><div class="w">
-      <div class="b"><h3>MatteHjelpern</h3>
+<section id="portefolje" style="padding-top:24px"><div class="w"><div class="pf rv">
+  <div class="pfh"><div><span class="k" data-i="pf0">Portefølje</span><h2 data-i="p0">Prosjekter vi allerede har bygget</h2></div></div>
+  <div class="projs">
+    <article class="pj">
+      <div class="shot"><img src="/img/mattehjelpern.webp" width="1000" height="563" loading="lazy" alt="MatteHjelpern: rutepapir med tall, figurer og tastatur på skjermen"></div>
+      <div class="b"><span class="tag" data-i="p1g">Skole og læring · Windows</span>
+        <h3><img class="plogo" src="/img/mh-logo.png" alt="" width="36" height="36">MatteHjelpern</h3>
         <p data-i="p1">Et matteverktøy for elever som forstår faget, men sliter med å skrive og tegne for hånd. Store knapper, ferdige symboler, rutenett og en håndbok som leses opp. Laget til lillebroren min, og nå tilgjengelig for flere.</p>
-        <p class="meta" data-i="p1m">Windows-program</p>
-        <a class="btn" href="https://mattehjelperen-iota.vercel.app" target="_blank" rel="noopener" data-i="pl1">Besøk MatteHjelpern</a></div>
-      <img src="/img/mattehjelpern.webp" width="1000" height="563" loading="lazy" data-a="p1a" alt="MatteHjelpern: rutepapir med tall, figurer og tastatur på skjermen">
-    </div></article>
-    <article class="pj df"><div class="w">
-      <div class="b"><h3>Define Optimization</h3>
-        <p data-i="p2">Et ytelsesprogram for Windows-spillere. Trimmer systemet, tester nettverket og samler crosshair, aim-trener, spillprofiler, volummikser og klipp på ett sted. Alle endringer kan angres med ett klikk.</p>
-        <p class="meta" data-i="p2m">Windows-program, 3 dager gratis prøveperiode</p>
-        <a class="btn" href="https://defineopti.vercel.app/" target="_blank" rel="noopener" data-i="pl2">Besøk Define</a></div>
-      <img src="/img/define.webp" width="1440" height="900" loading="lazy" data-a="p2a" alt="Define Optimization: dashbord med systemstatus og hurtigvalg">
-    </div></article>
-    <article class="pj ey"><div class="w">
-      <div class="b"><h3>EyeCatch Studios</h3>
-        <p data-i="p3">Et designstudio på nett for plakater, logoer, bannere og YouTube-thumbnails. Animert forside, portefølje, faste pakker og et bestillingsskjema der du kan legge ved egne bilder.</p>
-        <p class="meta" data-i="p3m">Nettside på engelsk. Designene lages med AI og finpusses for hånd</p>
-        <a class="btn" href="https://blikkfang.vercel.app/" target="_blank" rel="noopener" data-i="pl3">Besøk EyeCatch</a></div>
-      <img src="/img/eyecatch.webp" width="1440" height="900" loading="lazy" data-a="p3a" alt="EyeCatch Studios: forsiden med teksten «Design that turns heads» og tre plakater">
-    </div></article>
+        <a class="btn g" href="https://mattehjelperen-iota.vercel.app" target="_blank" rel="noopener"><span data-i="pl">Se prosjektet</span><svg class="i" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    </article>
+    <article class="pj">
+      <div class="shot"><img src="/img/define.webp" width="1440" height="900" loading="lazy" alt="Define Optimization: dashbord med systemstatus og hurtigvalg"></div>
+      <div class="b"><span class="tag" data-i="p2g">Spill og ytelse · Windows</span>
+        <h3>Define Optimization</h3>
+        <p data-i="p2">Et komplett ytelsesprogram for Windows-spillere. Trimmer systemet for spilling med live-statistikk, nettverksoptimalisering og fartstest, og samler crosshair-overlay, aim-trener og spillprofiler på ett sted. Har også MixMaster med volummikser og equalizer, og Define Your Clips for å ta opp og lagre klipp. Alle endringer kan angres med ett klikk.</p>
+        <p class="meta" data-i="p2m">3 dagers gratis prøveperiode · Lite- og Full-versjon</p>
+        <a class="btn g" href="https://defineopti.vercel.app/" target="_blank" rel="noopener"><span data-i="p2l">Se prosjektet</span><svg class="i" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    </article>
+    <article class="pj wide">
+      <div class="shot"><img src="/img/eyecatch.webp" width="1440" height="900" loading="lazy" alt="EyeCatch Studios: forsiden med teksten «Design that turns heads» og tre plakater"></div>
+      <div class="b"><span class="tag" data-i="p3g">Grafisk design · Nettside</span>
+        <h3><svg class="plogo" viewBox="0 0 66 66" aria-hidden="true"><rect width="66" height="66" fill="#e7e6ff"/><g transform="translate(9 17.700) scale(.727)" color="#111114" fill="#111114"><path d="M1 21Q33 -19 65 21Q33 61 1 21Z" fill="none" stroke="currentColor" stroke-width="5" transform="translate(4 2) scale(.88 .9)"/><circle cx="33" cy="21" r="13"/><circle cx="38" cy="16" r="4" fill="#e7e6ff"/></g></svg>EyeCatch Studios</h3>
+        <p data-i="p3">Et designstudio på nett for plakater, logoer, bannere og YouTube-thumbnails. Nettsiden har en animert forside, portefølje, faste pakker og et bestillingsskjema der du kan legge ved egne bilder.</p>
+        <p class="meta" data-i="p3m">Laget med AI og finpusset for hånd · Nettsiden er på engelsk</p>
+        <a class="btn g" href="https://blikkfang.vercel.app/" target="_blank" rel="noopener"><span data-i="p3l">Se prosjektet</span><svg class="i" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    </article>
   </div>
-</section>
+</div></div></section>
+
+<section id="for-hvem"><div class="w">
+  <div class="head rv"><span class="k" data-i="f0">For hvem?</span><h2 data-i="f1">Alle med et digitalt behov.</h2></div>
+  <div class="grid4">
+    <a class="card rv" href="#kontakt"><span class="ic"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span><span class="t"><h3 data-i="f2t">Privatpersoner</h3><p data-i="f2">Et eget verktøy for hobbyen, familien eller en hverdagsutfordring som ingen ferdig app løser helt.</p></span></a>
+    <a class="card rv" href="#kontakt"><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M5 15c-1.5 1.5-2 5-2 5s3.5-.5 5-2"/><path d="M9 18 6 15C8 9 13 4 21 3c-1 8-6 13-12 15z"/><circle cx="15" cy="9" r="2"/></svg></span><span class="t"><h3 data-i="f3t">Gründere</h3><p data-i="f3">Få idéen din ut i verden raskt, med en enkel første versjon du kan teste før du investerer mer.</p></span></a>
+    <a class="card rv" href="#kontakt"><span class="ic"><svg class="i" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/></svg></span><span class="t"><h3 data-i="f4t">Små bedrifter</h3><p data-i="f4">Spar timer hver uke på rutiner som kan automatiseres, og få verktøy som passer akkurat din drift.</p></span></a>
+    <a class="card rv" href="#kontakt"><span class="ic"><svg class="i" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 21a7 7 0 0 1 14 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.5a6 6 0 0 1 4 6.5"/></svg></span><span class="t"><h3 data-i="f5t">Organisasjoner og team</h3><p data-i="f5">Felles oversikt, enklere samarbeid og løsninger som flere kan bruke uten opplæring.</p></span></a>
+  </div>
+</div></section>
 
 <section id="prosess"><div class="w">
-  <div class="head"><h2 data-i="r1">Fra første melding til ferdig verktøy.</h2></div>
+  <div class="head rv"><span class="k" data-i="r0">Slik jobber vi</span><h2 data-i="r1">Enkelt fra første samtale til ferdig verktøy.</h2></div>
   <ol class="steps">
-    <li><h3 data-i="r2t">Vi forstår behovet</h3><p data-i="r2">Du forteller hva som er vanskelig, med dine egne ord. Vi stiller spørsmål til vi ser hele bildet.</p></li>
-    <li><h3 data-i="r3t">Du får et forslag</h3><p data-i="r3">Omfang, tidsramme og pris er på plass før noe bygges.</p></li>
-    <li><h3 data-i="r4t">Vi bygger, du prøver</h3><p data-i="r4">Vi viser underveis, så du kan justere kursen mens det fortsatt er enkelt.</p></li>
-    <li><h3 data-i="r5t">Vi leverer og følger opp</h3><p data-i="r5">Du får en kort innføring og noen å spørre når du lurer på noe.</p></li>
+    <li class="rv"><span class="n">1</span><h3 data-i="r2t">Vi forstår behovet</h3><p data-i="r2">Du forteller hva som er vanskelig, med dine egne ord. Vi stiller spørsmål til vi ser hele bildet.</p></li>
+    <li class="rv"><span class="n">2</span><h3 data-i="r3t">Vi foreslår en løsning</h3><p data-i="r3">Du får et tydelig forslag med omfang, tidsramme og pris før noe bygges.</p></li>
+    <li class="rv"><span class="n">3</span><h3 data-i="r4t">Vi bygger</h3><p data-i="r4">Vi viser underveis, så du kan justere kursen mens det fortsatt er enkelt.</p></li>
+    <li class="rv"><span class="n">4</span><h3 data-i="r5t">Vi leverer og følger opp</h3><p data-i="r5">Du får en løsning som fungerer, en kort innføring og noen å spørre når du lurer på noe.</p></li>
   </ol>
 </div></section>
 
-<section id="faq"><div class="w duo faqs">
-  <h2 data-i="q1">Det folk lurer på.</h2>
-  <div class="faq">
-    <details open><summary data-i="q2t">Hva koster det?</summary><p data-i="q2">Det avhenger av hva du trenger. Små verktøy og automatiseringer er ofte rimelige, større løsninger koster mer. Etter en kort samtale får du et konkret tilbud, og du vet prisen før vi starter.</p></details>
-    <details><summary data-i="q5t">Tar dere små prosjekter?</summary><p data-i="q5">Ja, gjerne. Mange av de beste verktøyene er små og løser én ting godt. Du trenger ikke et stort budsjett for å komme i gang.</p></details>
-    <details><summary data-i="q6t">Må jeg kunne noe om teknologi?</summary><p data-i="q6">Nei. Beskriv problemet med vanlige ord, så oversetter vi det til en løsning. Vi forklarer alt uten fagspråk.</p></details>
-    <details><summary data-i="q4t">Hva med vedlikehold etter levering?</summary><p data-i="q4">Vi kan ta oss av feilretting og små justeringer etter at løsningen er levert. Det avtaler vi sammen, så du vet hva du får.</p></details>
-    <details><summary data-i="q7t">Hvem snakker jeg med?</summary><p data-i="q7">Med den som bygger løsningen din, ikke med en kø.</p></details>
+<section id="verdier" style="padding-top:24px"><div class="w">
+  <div class="head rv"><span class="k" data-i="a0">Hva du kan regne med</span><h2 data-i="a1">Små prosjekter, tatt på alvor.</h2></div>
+  <div class="vals">
+    <div class="rv"><svg class="i" viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.5 9.5 8 11 4.5-1.5 8-6 8-11V5l-8-3z"/><path d="m9 12 2 2 4-4"/></svg><div><h3 data-i="a2t">Pålitelighet</h3><p data-i="a2">Det vi leverer skal virke, også på en tirsdag morgen når du trenger det.</p></div></div>
+    <div class="rv"><svg class="i" viewBox="0 0 24 24"><path d="M6 3h12l4 6-10 12L2 9l4-6z"/><path d="M2 9h20M12 21 8 9l4-6 4 6-4 12"/></svg><div><h3 data-i="a3t">Enkelhet</h3><p data-i="a3">Færre knapper, tydeligere valg. Verktøyet skal forklare seg selv.</p></div></div>
+    <div class="rv"><svg class="i" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></svg><div><h3 data-i="a4t">Personlig oppfølging</h3><p data-i="a4">Du snakker med den som bygger, ikke med en kø.</p></div></div>
+    <div class="rv"><svg class="i" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg><div><h3 data-i="a5t">Tilpasset deg</h3><p data-i="a5">Vi starter med behovet ditt, ikke med en ferdig mal.</p></div></div>
   </div>
 </div></section>
 
-<section id="kontakt"><div class="w">
-  <h2 data-i="c0">Fyll ut setningen, så tar vi det derfra.</h2>
-  <form id="f" novalidate>
-    <div class="mad" id="mad"></div>
-    <label class="fl"><span data-i="l4">Fortell litt mer</span><textarea id="ms" name="message" rows="4" data-ph="ph4" placeholder="Hva er tungvint i dag, og hvordan skulle du ønske det var?" aria-describedby="e-ms"></textarea><span class="er" id="e-ms" aria-live="polite"></span></label>
-    <label class="fl"><span data-i="l2">E-posten din</span><input id="em" name="email" type="email" autocomplete="email" data-ph="ph2" placeholder="din@epost.no" aria-describedby="e-em"><span class="er" id="e-em" aria-live="polite"></span></label>
-    <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <div class="send"><button class="btn" type="submit" id="go" data-i="send">Send forespørsel</button><p data-i="pv">Vi svarer vanligvis innen en til to dager. Opplysningene brukes bare til å svare deg, og sendes til oss gjennom skjematjenesten Web3Forms.</p></div>
-    <p class="er" id="e-send" role="alert"></p>
-  </form>
-  <div class="ok" id="ok" role="status" tabindex="-1" hidden><h3 data-i="ok1">Takk, meldingen er sendt!</h3><p data-i="ok2">Vi svarer deg så fort vi kan, vanligvis innen en til to dager.</p></div>
-  <p class="direct"><span data-i="dm">Vil du heller skrive direkte?</span> <a class="mail" href="#"></a> <span data-i="or">eller</span> <a href="https://instagram.com/seannwls" target="_blank" rel="noopener">@seannwls</a> <span data-i="on">på Instagram.</span></p>
+<section id="faq"><div class="w fc">
+  <div>
+    <div class="head rv"><span class="k" data-i="q0">Spørsmål og svar</span><h2 data-i="q1">Ofte stilte spørsmål.</h2></div>
+    <div class="faq">
+      <details class="rv"><summary data-i="q2t">Hva koster det?</summary><p data-i="q2">Det avhenger av hva du trenger. Små verktøy og automatiseringer er ofte rimelige, større løsninger koster mer. Etter en kort samtale får du et konkret tilbud, og du vet prisen før vi starter.</p></details>
+      <details class="rv"><summary data-i="q3t">Hvordan foregår et prosjekt?</summary><p data-i="q3">Vi tar en prat om behovet, du får et forslag, og så bygger vi i små steg du kan prøve underveis. Til slutt leverer vi og følger opp.</p></details>
+      <details class="rv"><summary data-i="q4t">Hva med vedlikehold etter levering?</summary><p data-i="q4">Vi kan ta oss av feilretting og små justeringer etter at løsningen er levert. Det avtaler vi sammen, så du vet hva du får.</p></details>
+      <details class="rv"><summary data-i="q5t">Tar dere små prosjekter?</summary><p data-i="q5">Ja, gjerne. Mange av de beste verktøyene er små og løser én ting godt. Du trenger ikke et stort budsjett for å komme i gang.</p></details>
+      <details class="rv"><summary data-i="q6t">Må jeg kunne noe om teknologi?</summary><p data-i="q6">Nei. Beskriv problemet med vanlige ord, så oversetter vi det til en løsning. Vi forklarer alt uten fagspråk.</p></details>
+    </div>
+  </div>
+  <div class="ct rv" id="kontakt">
+    <span class="k" data-i="k0">Kontakt oss</span><h2 data-i="k1">Fortell oss hva du trenger.</h2>
+    <p class="intro" data-i="k2">Du kan beskrive behovet fritt, med dine egne ord. Du trenger ikke vite hvordan det skal løses teknisk, det finner vi ut sammen.</p>
+    <div class="direct"><a id="mail" href="#"><svg class="i" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><span>epost</span></a><a href="https://instagram.com/seannwls" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></svg>@seannwls</a></div>
+    <form id="f" novalidate>
+      <div class="two">
+        <label><span><span data-i="l1">Navn</span> *</span><input id="nm" name="name" autocomplete="name" data-ph="ph1" placeholder="Ditt navn" aria-describedby="e-nm"><span class="er" id="e-nm" aria-live="polite"></span></label>
+        <label><span><span data-i="l2">E-post</span> *</span><input id="em" name="email" type="email" autocomplete="email" data-ph="ph2" placeholder="din@epost.no" aria-describedby="e-em"><span class="er" id="e-em" aria-live="polite"></span></label>
+      </div>
+      <label><span><span data-i="l3">Emne</span> *</span><input id="sb" name="subject" data-ph="ph3" placeholder="Hva gjelder det?" aria-describedby="e-sb"><span class="er" id="e-sb" aria-live="polite"></span></label>
+      <label><span><span data-i="l4">Melding</span> *</span><textarea id="ms" name="message" data-ph="ph4" placeholder="Fortell kort om prosjektet, idéen eller behovet ditt …" aria-describedby="e-ms"></textarea><span class="er" id="e-ms" aria-live="polite"></span></label>
+      <div class="two">
+        <label><span><span data-i="l5">Budsjett</span> <small data-i="l6">(valgfritt)</small></span>
+          <select name="budget"><option value="" data-i="o0">Vet ikke ennå</option><option data-i="o1">Under 5 000 kr</option><option data-i="o2">5 000 – 20 000 kr</option><option data-i="o3">Over 20 000 kr</option></select></label>
+        <label><span><span data-i="l7">Tidsramme</span> <small data-i="l6">(valgfritt)</small></span>
+          <select name="timeframe"><option value="" data-i="o0">Vet ikke ennå</option><option data-i="o4">Haster, trenger det snart</option><option data-i="o5">Innen en måned</option><option data-i="o6">Ingen hast</option></select></label>
+      </div>
+      <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit"><span data-i="send">Send forespørsel</span><svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <p class="er" id="e-send" role="alert"></p>
+    </form>
+    <div class="ok" id="ok" role="status" tabindex="-1" hidden><span class="ic"><svg class="i" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></svg></span><h3 data-i="ok1">Takk, meldingen er sendt!</h3><p class="mut" style="margin-top:6px;font-size:14px" data-i="ok2">Vi svarer deg så fort vi kan, vanligvis innen en til to dager.</p></div>
+  </div>
 </div></section>
 </main>
 
 <footer><div class="w">
-  <div class="mirror" aria-hidden="true"><svg viewBox="14 9 362 92"><path d="M110 26H38Q24 26 24 40V46Q24 60 38 60H92Q106 60 106 74V80Q106 94 92 94H20M143.9 10L176 94L206 44L236 94L268.1 10M300 26V94H340Q368 94 368 60Q368 26 340 26Z"/></svg><svg viewBox="14 9 362 92"><path d="M110 26H38Q24 26 24 40V46Q24 60 38 60H92Q106 60 106 74V80Q106 94 92 94H20M143.9 10L176 94L206 44L236 94L268.1 10M300 26V94H340Q368 94 368 60Q368 26 340 26Z"/></svg></div>
-  <p><span>© 2026 SWD Norway, Swann Developments</span> <a href="#top" data-i="up">Til toppen</a></p>
+  <a class="brand" href="#top" aria-label="SWD Norway"><b>SWD</b><span>Norway</span></a>
+  <span class="tl" data-i="ft">Digitale verktøy som gjør hverdagen enklere.</span>
+  <nav aria-label="Footer"><a href="#historie" data-i="n1">Historien</a><a href="#portefolje" data-i="np">Portefølje</a><a href="#faq" data-i="n4">Spørsmål</a><a href="#kontakt" data-i="nc">Kontakt oss</a></nav>
+  <div class="so"><a href="https://instagram.com/seannwls" target="_blank" rel="noopener" aria-label="Instagram"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></svg></a><a id="mail2" href="#" aria-label="E-post"><svg class="i" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></a></div>
+  <p class="cp">© 2026 SWD Norway · Swann Developments</p>
 </div></footer>
+
+<script>
+/* ===== INNSTILLINGER ===== */
+var EMAIL = "seanmattehjelpern@gmail.com";
+var WEB3FORMS_KEY = "f108686b-cf83-47e0-badf-d4864bfc7b95";
+
+var T = {en:{
+skip:"Skip to content",nh:"Home",n1:"Our story",n2:"What we build",np:"Portfolio",n3:"How we work",n4:"FAQ",nc:"Contact us",
+h1a:"Digital tools that actually make",h1b:"everyday life easier.",
+lead:"We build custom websites, apps and automations for individuals, small businesses and organisations. Tell us what takes too much time, and we’ll find a simple solution.",
+c1:"Send a request",c2:"See what we can build",t1:"No technical knowledge needed",t2:"Personal follow-up",t3:"From small idea to finished solution",
+s0:"Our story",s1:"It started with helping my little brother.",
+s2:"He understood maths just fine, but getting the answer down on paper was what held him back. So I built a small tool: a grid, big buttons and ready-made symbols, so he could focus on thinking.",
+s3:"It worked better than I had dared hope. And it made me think about everyone else with a small, practical problem that a simple digital solution can remove.",
+s4:"Good tools don’t have to be big. They just have to fit the person using them.",
+b0:"What we build",b1:"From small helpers to complete solutions.",
+v1t:"Custom websites and web apps",v1:"Websites, booking tools and small apps that run right in the browser, with nothing to install.",
+v2t:"Internal tools and dashboards",v2:"Gather numbers, lists and routines in one place, so your team can leave the spreadsheet nobody fully trusts.",
+v3t:"Automating repetitive tasks",v3:"Stop copying, pasting and sending the same thing again and again. Let the machine handle the boring part.",
+v4t:"Simple mobile-friendly solutions",v4:"Tools that work as well on a phone as on a PC, with big buttons and a clear layout.",
+v5t:"Integrations between systems",v5:"Get the programs you already use to talk to each other, so data flows where it should.",
+v6t:"Technical advice and idea development",v6:"Got an idea but don’t know where to start? We help you work out what’s worth building.",
+pf0:"Portfolio",p0:"Projects we have already built",p1g:"School and learning · Windows",
+p1:"A maths tool for students who understand the subject but struggle to write and draw by hand. Big buttons, ready-made symbols, a grid and a handbook that reads aloud. Made for my little brother, now available to others.",
+p2g:"Gaming & performance · Windows",p2:"A complete performance app for Windows gamers. Tunes your system for gaming with live stats, network optimization and a speed test, and brings crosshair overlay, aim trainer and game presets together in one place. Includes MixMaster with a volume mixer and equalizer, and Define Your Clips for recording and saving clips. Every change can be undone in one click.",p2m:"3-day free trial · Lite and Full editions",p2l:"See the project",
+p3g:"Graphic design · Website",p3:"An online design studio for posters, logos, banners and YouTube thumbnails. The site has an animated front page, a portfolio, fixed packages and an order form where you can attach your own images.",p3m:"Made with AI and refined by hand · Website in English",p3l:"See the project",
+pl:"See the project",
+f0:"Who is it for?",f1:"Anyone with a digital need.",
+f2t:"Individuals",f2:"A tool of your own for a hobby, the family or an everyday challenge that no ready-made app quite solves.",
+f3t:"Founders",f3:"Get your idea out into the world quickly, with a simple first version you can test before investing more.",
+f4t:"Small businesses",f4:"Save hours every week on routines that can be automated, and get tools that fit exactly how you work.",
+f5t:"Organisations and teams",f5:"A shared overview, easier collaboration and solutions many people can use without training.",
+r0:"How we work",r1:"Simple, from first chat to finished tool.",
+r2t:"We understand the need",r2:"You tell us what’s difficult, in your own words. We ask questions until we see the whole picture.",
+r3t:"We propose a solution",r3:"You get a clear proposal with scope, timeline and price before anything is built.",
+r4t:"We build",r4:"We show progress along the way, so you can adjust while it’s still easy.",
+r5t:"We deliver and follow up",r5:"You get a solution that works, a short walkthrough and someone to ask when you wonder about something.",
+a0:"What you can count on",a1:"Small projects, taken seriously.",
+a2t:"Reliability",a2:"What we deliver should work, even on a Tuesday morning when you need it.",
+a3t:"Simplicity",a3:"Fewer buttons, clearer choices. The tool should explain itself.",
+a4t:"Personal follow-up",a4:"You talk to the person who builds it, not a queue.",
+a5t:"Fitted to you",a5:"We start from your need, not from a ready-made template.",
+q0:"Questions and answers",q1:"Frequently asked questions.",
+q2t:"What does it cost?",q2:"It depends on what you need. Small tools and automations are often affordable, larger solutions cost more. After a short chat you get a concrete quote, so you know the price before we start.",
+q3t:"How does a project work?",q3:"We talk through the need, you get a proposal, and then we build in small steps you can try along the way. At the end we deliver and follow up.",
+q4t:"What about maintenance after delivery?",q4:"We can handle bug fixes and small adjustments after delivery. We agree on that together, so you know what you get.",
+q5t:"Do you take small projects?",q5:"Yes, gladly. Many of the best tools are small and do one thing well. You don’t need a big budget to get started.",
+q6t:"Do I need to know anything about technology?",q6:"No. Describe the problem in plain words and we’ll turn it into a solution. We explain everything without jargon.",
+k0:"Contact us",k1:"Tell us what you need.",
+k2:"You can describe the need freely, in your own words. You don’t need to know how it should be solved technically, we’ll work that out together.",
+l1:"Name",l2:"Email",l3:"Subject",l4:"Message",l5:"Budget",l6:"(optional)",l7:"Timeframe",
+o0:"Not sure yet",o1:"Under NOK 5,000",o2:"NOK 5,000 – 20,000",o3:"Over NOK 20,000",o4:"Urgent, need it soon",o5:"Within a month",o6:"No rush",
+ph1:"Your name",ph2:"you@email.com",ph3:"What is it about?",ph4:"Briefly describe the project, idea or need …",
+send:"Send request",ok1:"Thanks, your message has been sent!",ok2:"We’ll reply as soon as we can, usually within a day or two.",
+ft:"Digital tools that make everyday life easier.",
+"e.send":"We couldn’t send that just now. Please try again, or email us directly.","e.nm":"Please enter your name.","e.em":"Please enter a valid email address.","e.sb":"Please add a short subject.","e.ms":"Please write a few words about what you need.",
+"m.title":"SWD Norway – digital tools that make everyday life easier",
+"m.desc":"We build custom websites, apps, automations and tools for individuals, small businesses and organisations."}};
+var NO = {"e.send":"Kunne ikke sende akkurat nå. Prøv igjen, eller send oss en e-post direkte.","e.nm":"Skriv inn navnet ditt.","e.em":"Skriv inn en gyldig e-postadresse.","e.sb":"Legg til et kort emne.","e.ms":"Skriv noen ord om hva du trenger.",
+"m.title":document.title,"m.desc":document.querySelector("meta[name=description]").content};
+var lang = "no";
+
+function setLang(l){
+  lang = l; var d = l==="no" ? null : T[l];
+  document.documentElement.lang = l;
+  document.querySelectorAll("[data-i]").forEach(function(e){
+    if(!e.hasAttribute("data-no")) e.setAttribute("data-no", e.textContent);
+    e.textContent = d && d[e.dataset.i] ? d[e.dataset.i] : e.getAttribute("data-no");
+  });
+  document.querySelectorAll("[data-ph]").forEach(function(e){
+    if(!e.hasAttribute("data-pno")) e.setAttribute("data-pno", e.placeholder);
+    e.placeholder = d && d[e.dataset.ph] ? d[e.dataset.ph] : e.getAttribute("data-pno");
+  });
+  document.querySelectorAll(".lang button").forEach(function(b){ b.setAttribute("aria-pressed", b.dataset.l===l); });
+  document.title = (d||NO)["m.title"];
+  document.querySelector("meta[name=description]").content = (d||NO)["m.desc"];
+  document.querySelectorAll(".er").forEach(function(e){ if(e.textContent) e.textContent = msg(e.id.slice(2)); });
+  try{ localStorage.setItem("lang", l); }catch(x){}
+}
+function msg(k){ return (lang==="no"?NO:T[lang])["e."+k]; }
+document.querySelectorAll(".lang button").forEach(function(b){ b.onclick = function(){ setLang(b.dataset.l); }; });
+
+/* e-post */
+document.querySelector("#mail span").textContent = EMAIL;
+["mail","mail2"].forEach(function(id){ document.getElementById(id).href = "mailto:"+EMAIL; });
+
+/* mobilmeny */
+var menu=document.querySelector(".menu"), links=document.getElementById("links");
+menu.onclick=function(){ var o=links.classList.toggle("open"); menu.setAttribute("aria-expanded",o); };
+links.addEventListener("click",function(e){ if(e.target.closest("a")){ links.classList.remove("open"); menu.setAttribute("aria-expanded",false); } });
+
+/* skjema */
+var f = document.getElementById("f");
+function bad(id,k,cond){
+  var i=document.getElementById(id), e=document.getElementById("e-"+id);
+  e.textContent = cond ? msg(k) : ""; i.setAttribute("aria-invalid", cond);
+  return cond;
+}
+f.addEventListener("submit", function(ev){
+  ev.preventDefault();
+  var em=document.getElementById("em").value.trim();
+  var errs=[bad("nm","nm",!document.getElementById("nm").value.trim()),
+    bad("em","em",!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)),
+    bad("sb","sb",!document.getElementById("sb").value.trim()),
+    bad("ms","ms",document.getElementById("ms").value.trim().length<5)];
+  if(errs.indexOf(true)>-1){ f.querySelector("[aria-invalid=true]").focus(); return; }
+  if(f.botcheck.checked) return;
+  var btn=f.querySelector("button[type=submit]"), lab=btn.querySelector("span"), st=document.getElementById("e-send");
+  st.textContent=""; btn.disabled=true; lab.textContent=lang==="no"?"Sender …":"Sending…";
+  var data=Object.fromEntries(new FormData(f)); delete data.botcheck; data.access_key=WEB3FORMS_KEY; data.from_name="SWD Norway";
+  fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(data)})
+    .then(function(r){ return r.json(); })
+    .then(function(j){ if(!j.success) throw new Error("fail"); f.hidden=true; var ok=document.getElementById("ok"); ok.hidden=false; ok.focus(); })
+    .catch(function(){ st.textContent=msg("send"); })
+    .then(function(){ btn.disabled=false; lab.textContent=lang==="no"?"Send forespørsel":T[lang].send; });
+});
+f.addEventListener("input", function(e){ if(e.target.getAttribute("aria-invalid")==="true"){ e.target.setAttribute("aria-invalid","false"); var er=document.getElementById("e-"+e.target.id); if(er) er.textContent=""; } });
+
+/* scroll-reveal */
+var io = "IntersectionObserver" in window ? new IntersectionObserver(function(es){ es.forEach(function(x){ if(x.isIntersecting){ x.target.classList.add("in"); io.unobserve(x.target); } }); },{threshold:.1,rootMargin:"0px 0px -40px 0px"}) : null;
+document.querySelectorAll(".rv").forEach(function(e){ var i=[].indexOf.call(e.parentNode.children,e); e.style.transitionDelay=(i%4*80)+"ms"; io ? io.observe(e) : e.classList.add("in"); });
+
+/* nav: skygge + aktiv lenke */
+var navEl=document.querySelector("header.nav"), navA=[].slice.call(document.querySelectorAll(".links a"));
+var secs=navA.map(function(a){ return document.querySelector(a.getAttribute("href")); });
+function onScroll(){
+  navEl.classList.toggle("sc", scrollY>8);
+  var y=scrollY+innerHeight*.35, cur=0;
+  secs.forEach(function(s,i){ if(s && s.getBoundingClientRect().top+scrollY<=y) cur=i; });
+  if(innerHeight+scrollY>=document.documentElement.scrollHeight-4) cur=navA.length-1;
+  navA.forEach(function(a,i){ a.classList.toggle("on", i===cur); });
+}
+addEventListener("scroll",onScroll,{passive:true}); onScroll();
+
+try{ var s=localStorage.getItem("lang"); if(s && T[s]) setLang(s); }catch(x){}
+</script>
 </body>
 </html>
